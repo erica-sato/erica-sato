@@ -64,7 +64,7 @@ SQLAlchemy / Jinja2 / HTML / CSS / JavaScript
 
 - IBM Data Science Professional Certificate
 - Webクリエイター能力認定試験 エキスパート
-- 看護師免許
+- 看護師
 - 救急救命士免許
 
 ## Portfolio
