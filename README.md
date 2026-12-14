@@ -59,7 +59,6 @@ SQLAlchemy / Jinja2 / HTML / CSS / JavaScript
 - [未受診妊婦搬送支援AI](https://github.com/erica-sato/maternal_emergency_ai)
 - [クリニックのWebマーケティング分析](https://github.com/erica-sato/A_Clinic_Marketing_Analysis)
 - [DNARに関する医療データ分析](https://github.com/erica-sato/DNAR_analysis)
-- [レセプトデータ分析・ヘルスケアAI構想](https://github.com/erica-sato/recept-data-analysis-health-ai)
 
 ## Certifications
 
